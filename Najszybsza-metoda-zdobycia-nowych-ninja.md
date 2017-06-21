@@ -6,4 +6,4 @@ Po wejściu do interfejsu rekrutacji, można zobaczyć skrzynie do losowania. Na
 
 Jeśli posiada się wystarczająco dużo fragmentów ninja, można kliknąć w dolnym menu w przycisk „Ninja”, znaleźć konkretną postać i ją zamienić. Każdy ninja potrzebuje innych fragmentów, a im lepsi ninja, tym więcej fragmentów potrzeba do ich przemiany. Fragmenty można także użyć do podniesienia poziomu gwiazdek, a im więcej gwiazdek, tym więcej mocy posiada dany ninja.
 
-Dołącz już teraz do Naruto OL i zrekrutuj swoich ulubionych ninja!
+Dołącz już teraz do [naruto online](http://naruto.oasgames.com/pl/) i zrekrutuj swoich ulubionych ninja!
