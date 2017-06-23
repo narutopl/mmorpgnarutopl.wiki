@@ -1,9 +1,9 @@
 W Naruto OL znajdziemy więcej dostępnych strategii gry niż w większości gier MMORPG. Ważną rolę odrywa tu możliwość combo i zniewolenia. Dobierając ninja do drużyny, można kierować się combo, atrybutami ninja, a także konkretnego przeciwnika. Możliwości doboru są naprawdę nieskończone. Zwiększanie gwiazdek ninja, praktyka oraz przebudzenie to następne dodatkowe możliwości rozwoju ninja i podnoszenia mocy.
 
-
+![naruto online](https://pbs.twimg.com/media/DCz_yV-UQAAsi3W.jpg)
 Istotną kwestią w Naruto OL jest zdobywanie ekwipunku oraz jego ulepszanie. W grze stworzono wiele funkcji, pozwalających na ulepszenie ekwipunku, takich jak: wzmocnienie, ulepszenie, osadzanie magatam, udoskonalenie, oczyszczanie. Dzięki temu można podnieść poziom, jakość i siłę ekwipunku!
-
-Wzmocnienie ekwipunku to jedna z podstawowych metod rozwoju w [naruto online](http://naruto.oasgames.com/pl/). Poprzez wzmocnienie ekwipunku zwiększają się jego atrybuty oraz poziom. Aby go ulepszyć, należy wydać odpowiednią ilość miedziaków. Ekwipunek można ulepszyć jedynie do poziomu swojej głównej postaci. Aby wzmocnić, można kliknąć przycisk jednorazowego wzmocnienia lub przycisk automatycznego wzmocnienia, który ulepszy ekwipunek do najwyższego możliwego poziomu. Oczywiście należy najpierw posiadać odpowiednią ilość miedziaków.
+![Naruto Online Krótkie wprowadzenie do systemu wzmacniania](https://pbs.twimg.com/media/DCz_sRsUQAAkVMI.jpg)
+Wzmocnienie ekwipunku to jedna z podstawowych metod rozwoju w [Naruto online](http://naruto.oasgames.com/pl/). Poprzez wzmocnienie ekwipunku zwiększają się jego atrybuty oraz poziom. Aby go ulepszyć, należy wydać odpowiednią ilość miedziaków. Ekwipunek można ulepszyć jedynie do poziomu swojej głównej postaci. Aby wzmocnić, można kliknąć przycisk jednorazowego wzmocnienia lub przycisk automatycznego wzmocnienia, który ulepszy ekwipunek do najwyższego możliwego poziomu. Oczywiście należy najpierw posiadać odpowiednią ilość miedziaków.
 
 Ekwipunek można ulepszać począwszy od ekwipunku Genina, a kończąc na ekwipunku najwyższej jakości. Atrybuty uzyskanie dzięki ulepszeniu znacznie przewyższają atrybuty dodane dzięki wzmocnieniu. Aby ulepszyć ekwipunek, należy posiadać odpowiednie przedmioty. Po ich zdobyciu można rozpocząć ulepszanie. Przedmioty te można zdobyć przechodząc kampanie, w wydarzeniach, nagrodach oraz na wiele innych sposobów. Egzamin ninja to również ważna droga do ich zdobycia!
 
